@@ -64,6 +64,46 @@ Gradle current на 2026-12-10: 9.9.4 (services.gradle.org/versions/current, п�
 не в чат, не в git, не в логи. Репозиторий `Grimlockich/word-garden` на момент проверки PUBLIC
 (в старом README значился приватным) — пользователь предупреждён.
 
+## D17. Архитектура и версии утверждены координатором (2026-12-10, по docs/architecture.md)
+
+- **Модули:** `:core` (чистый Kotlin/JVM), `:data` (Room + DataStore), `:app` (Compose).
+  Зависимости: app → data → core, app → core; core без Android/UI. DI ручной (AppContainer +
+  ViewModelFactory), без Hilt. Генерация — только вне главного потока (Dispatchers.Default).
+- **Версии (проверены 04 по официальным источникам 2026-12-10):** JDK Temurin 21; Gradle 9.9.4;
+  AGP 9.5.3; Kotlin/KGP и compose-плагин 2.5.0 (резерв 2.4.21); KSP 2.3.15; Compose BOM 2026.12.00;
+  Room 2.8.5; DataStore 1.3.0; Lifecycle 2.11.1; Activity 1.13.0; Navigation 2.10.2;
+  coroutines 1.11.0; JUnit 4.13.2; Robolectric 4.18.1; androidx.test:core 1.7.0.
+  Источник истины по версиям — docs/architecture.md §3; изменения — через координатора с перепроверкой.
+- **AGP 9:** built-in Kotlin (НЕ применять kotlin-android в :app/:data), Room только через KSP
+  (kapt несовместим), kotlin { compilerOptions }, Java/Kotlin target 17, version catalog.
+- **SDK/ID:** compileSdk 36, targetSdk 36, minSdk 24; **applicationId `org.wordgarden.app`**
+  (утверждено; не конфликтует со старым `org.wordgarden.game`); versionCode 1, versionName 0.1.0.
+- **Wrapper:** процедура architecture.md §7 (jar из gradle/gradle tag v9.9.4, SHA-256 сверен с
+  официальным wrapperChecksum — совпал; distributionSha256Sum в properties; chmod +x gradlew).
+- **CI:** ubuntu-latest, pinned SHA actions (architecture.md §10), задачи :core:test
+  :data:testDebugUnitTest :app:testDebugUnitTest :app:assembleDebug, артефакт APK.
+  Эмулятор-job отложен до этапов 7–8. Финальное подтверждение совместимости версий — первый зелёный CI.
+- **За 07 закреплены** WordGardenApp.kt и AppContainer.kt (дополнение к таблице plan.md).
+- Риски (Kotlin 2.5.0 final ↔ Gradle 9.9.4 тестировался до Beta1; BOM↔Kotlin явно не таблицован)
+  приняты: подтверждаются первым прогоном CI, резерв Kotlin 2.4.21.
+
+## D16. Лицензионные решения координатора (2026-12-10, по docs/licenses.md §12)
+
+1. **Словарь:** основной кандидат — русский Викисловарь (CC BY-SA 4.0, дамп dumps.wikimedia.org);
+   запасной — hunspell ru_RU (BSD-подобная, атрибуция + пометка изменений). OpenCorpora заблокирована
+   (сайт недоступен, лицензия только по архиву 2024) — не включать до восстановления и перепроверки.
+   11-dictionary-sources обязан проверить фактическую доступность, размер и извлекаемость списка
+   русских нарицательных существительных (им. п., ед. ч.); если оба источника практически неудобны —
+   предложить собственный курируемый список с честной маркировкой provenance (решение координатора).
+2. **JUnit (EPL-1.0/2.0):** утверждено явное исключение для test-only зависимостей; в APK не
+   распространяются. Прочие зависимости — только Apache-2.0/MIT/BSD/ISC.
+3. **Лицензия собственного кода:** Apache-2.0 (файл LICENSE добавляется на этапе каркаса;
+   пользователь может изменить решение).
+4. **Товарные знаки** «Word Garden»/«Сад слов»: не проверены; пункт обязательного чек-листа релиза (48).
+5. **AGP:** подтвердить Apache-2.0 по официальному источнику при фиксации версий (04/07).
+6. **Смешивание CC BY-SA 3.0 и 4.0 запрещено** без отдельного анализа координатора; словарь
+   упаковывается из одного источника с одной лицензией, атрибуция и NOTICE — в комплекте (12).
+
 ## D15. Экономика и нормализация утверждены пользователем (2026-12-10)
 
 **Пакет A (предложения 03-game-design) утверждён как значения по умолчанию единого конфига:**
