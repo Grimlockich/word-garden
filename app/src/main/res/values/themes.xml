@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовая тема каркаса: без ActionBar, системная светлая основа
+         (appcompat/material-зависимостей в каркасе нет).
+         Финальную визуальную систему Word Garden создаст 26-visual-design. -->
+    <style name="Theme.WordGarden" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

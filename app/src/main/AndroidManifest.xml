@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Word Garden — каркас приложения (07-android-bootstrap).
+     Разрешений НЕТ: игра полностью автономна, без сети и опасных разрешений (бриф, D4).
+     Иконку/строки добавят владельцы UI/локализации на следующих этапах. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".WordGardenApp"
+        android:allowBackup="true"
+        android:label="Word Garden"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WordGarden">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

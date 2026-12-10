@@ -10,6 +10,16 @@ local.properties
 captures/
 output.json
 
+# Kotlin / служебные файлы сборки (дополнено 07-android-bootstrap)
+.kotlin/
+*.hprof
+
+# Секреты подписи — никогда не коммитить (D10; подпись настроит 45-release-signing)
+keystore.properties
+signing.properties
+*.p12
+*.pfx
+
 # IDE
 .idea/
 *.iml
@@ -17,6 +27,12 @@ output.json
 
 # Node (инструменты пайплайна словаря)
 node_modules/
+
+# Словарные дампы (~340 МБ) и промежуточные файлы пайплайна (несколько ГБ) —
+# агент 12-dictionary-pipeline; НИКОГДА не коммитить (дополнено 07 по координатору)
+tools/dictionary/sources/download/
+tools/dictionary/work/
+tools/dictionary/download/
 
 # Локальные профили агентов — не публикуются
 .opencode/

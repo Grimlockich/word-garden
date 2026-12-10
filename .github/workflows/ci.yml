@@ -1,0 +1,44 @@
+# Word Garden — CI (черновик 07-android-bootstrap по architecture.md §10; финал — 43-github-ci).
+# Все actions — pinned SHA (получены 04 через git ls-remote официальных репозиториев
+# 2026-12-10, разыменованные коммиты аннотированных тегов). Обновлять SHA — только
+# с перепроверкой через git ls-remote. Секреты не используются (release-подпись — этап 45).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      # Кэширует дистрибутив wrapper, зависимости и build cache Gradle —
+      # отдельный actions/cache не нужен (architecture.md §10).
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5.0.2
+
+      - name: Unit tests and debug APK
+        run: ./gradlew :core:test :data:testDebugUnitTest :app:testDebugUnitTest :app:assembleDebug --stacktrace
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: word-garden-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
