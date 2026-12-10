@@ -1,0 +1,23 @@
+{
+  "totalTitles": 2546831,
+  "cyrLowercaseOnly": 1436121,
+  "cyrLowerLen3to8": 283566,
+  "upperFirst": 97184,
+  "sample": [
+    "page_title",
+    "!",
+    "!!",
+    "!=",
+    "!?",
+    "\"",
+    "$",
+    "%",
+    "&",
+    "&c.",
+    "'",
+    "'Alekelia",
+    "'Aukekulelia",
+    "'Eulopa",
+    "'adal"
+  ]
+}

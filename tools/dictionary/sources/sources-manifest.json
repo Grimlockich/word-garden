@@ -1,0 +1,91 @@
+{
+  "manifestVersion": 1,
+  "createdAt": "2026-12-10",
+  "owner": "11-dictionary-sources",
+  "note": "Зафиксированные источники словаря Word Garden. Хэши проверены реальными скачиваниями 2026-12-10 (см. probe-report*.json). Большие файлы НЕ коммитятся; загрузка — fetch.mjs в каталог download/ (содержимое игнорируется git).",
+  "wiktionary": {
+    "license": "CC-BY-SA-4.0",
+    "licenseNote": "Дуальная CC BY-SA 4.0 + GFDL по Условиям использования Викимедиа; проект выбирает CC BY-SA 4.0 (docs/licenses.md §3.1). Атрибуция и share-alike обязательны для производного списка.",
+    "dumpDate": "20261201",
+    "dumpStatusUrl": "https://dumps.wikimedia.org/ruwiktionary/20261201/dumpstatus.json",
+    "dumpStatusJob": "articlesdumprecombine",
+    "pagesArticles": {
+      "file": "ruwiktionary-20261201-pages-articles.xml.bz2",
+      "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles.xml.bz2",
+      "bytes": 339909965,
+      "sha1": "a558e82cbf3450e301f4a8cd8868b48820c08112",
+      "md5": "a8853fd1b5fa54a112c790d45ba977db",
+      "hashSource": "официальный dumpstatus.json (job articlesdumprecombine), проверен HEAD 200 и Range GET 206 (magic BZh9) 2026-12-10",
+      "lastModified": "Wed, 02 Dec 2026 00:01:02 GMT",
+      "compression": "bzip2",
+      "format": "MediaWiki XML export (страницы ns0 с wikitext)"
+    },
+    "splitParts": [
+      { "file": "ruwiktionary-20261201-pages-articles1.xml-p1p1500000.bz2", "bytes": 237019329, "sha1": "fe18615cf15ad3197f61c25170a752fc1501c444" },
+      { "file": "ruwiktionary-20261201-pages-articles1.xml-p1500001p3000000.bz2", "bytes": 81943073, "sha1": "cb7767cbe90b60682b9c8f6872fc02e4db9e787e" },
+      { "file": "ruwiktionary-20261201-pages-articles1.xml-p3000001p3181299.bz2", "bytes": 21631737, "sha1": "171d800084b16b8f35c80a2491750689de83dea2" }
+    ],
+    "allTitlesNs0": {
+      "file": "ruwiktionary-20261201-all-titles-in-ns0.gz",
+      "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/ruwiktionary-20261201-all-titles-in-ns0.gz",
+      "bytes": 9275336,
+      "sha256": "ee873be8cbb89d54c1761925a41c9019233fed685f5d15f9e35df75a26071db7",
+      "hashSource": "SHA-256 реально скачанного файла 2026-12-10 (probe-report-4.json)",
+      "lastModified": "Wed, 02 Dec 2026 00:57:34 GMT",
+      "compression": "gzip",
+      "format": "заголовки страниц ns0, по одному на строку (первая строка — заголовок page_title)",
+      "stats": { "totalTitles": 2546830, "cyrLowercaseOnly": 1436121, "cyrLowerLen3to8": 283566, "upperFirst": 97184, "note": "В файле 2546831 строка, включая служебную page_title; заголовков страниц — 2546830. probe-titles-stats.json считает все строки (totalTitles=2546831)." }
+    },
+    "apiFacts": {
+      "endpoint": "https://ru.wiktionary.org/w/api.php",
+      "categoryNouns": "Категория:Русские существительные",
+      "categoryNounsPages": 180662,
+      "categoryNounsSubcats": 19,
+      "categoryPluraleTantum": "Категория:Pluralia tantum/ru",
+      "categoryPluraleTantumPages": 1393,
+      "categoryAbbrev": "Категория:Аббревиатуры/ru",
+      "categoryAbbrevPages": 3214,
+      "note": "Категория существительных содержит имена собственные и словоформы — сама по себе НЕ является готовым списком нарицательных лемм. Вспомогательные списки (Pluralia tantum/ru, Аббревиатуры/ru) можно выгрузить через list=categorymembers (500/запрос, пауза ≥1.2 с; при burst-запросах наблюдался HTTP 429)."
+    }
+  },
+  "hunspell": {
+    "license": "BSD-подобная (полный текст — README_ru_RU.txt)",
+    "licenseNote": "Copyright (c) 1997-2008 Alexander I. Lebedev; модификации 2012 Laszlo Nemeth. 4 условия: копирайт+условия+дисклеймер в исходной и бинарной формах; пометка изменений; имя автора не использовать для продвижения. Share-alike нет. Тезаурус th_ru_RU_M_aot_and_v2 (LGPL 2.1) в том же каталоге НЕ используется.",
+    "repo": "https://github.com/LibreOffice/dictionaries",
+    "commit": "79195b017e6d70151337856c59e7d13d311d6630",
+    "commitDate": "2026-11-24",
+    "files": {
+      "ru_RU.dic": {
+        "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/ru_RU/ru_RU.dic",
+        "bytes": 3473191,
+        "sha256": "f6047416a0204adbecf3a451b874ec8a97ee37e2cbc714466ef04d8dbcc0d6fc",
+        "format": "первая строка — число лемм (146269); далее лемма/аффиксные флаги, UTF-8",
+        "stats": { "entries": 146269, "withFlags": 130191, "distinctFlags": 25, "upperFirst": 3421, "allUpper": 126, "withHyphen": 0, "withYo": 7347 }
+      },
+      "ru_RU.aff": {
+        "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/ru_RU/ru_RU.aff",
+        "bytes": 71236,
+        "sha256": "38ce7d4af78e211e9bafe4bf7e3d6a2c420591136cb738ec6648f8fdf6524cd7",
+        "format": "аффиксные правила hunspell (SFX/PFX/TRY и пр.)"
+      },
+      "README_ru_RU.txt": {
+        "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/ru_RU/README_ru_RU.txt",
+        "bytes": 1886,
+        "sha256": "262af2f6ad70a61e5ee1332ff44fa8ee50edca819cf33207d8ad6ba6a0c9be52",
+        "format": "текст лицензии (BSD-подобная)"
+      }
+    },
+    "hashSource": "SHA-256 реально скачанных файлов 2026-12-10 (probe-report-4.json); копия README и .aff лежит в этом каталоге, .dic — пробник первых 120 строк (ru_RU.dic.sample.txt)"
+  },
+  "devDependenciesForPipeline": {
+    "note": "Dev-only (в APK не попадают); белый список docs/licenses.md §7.3. Проверено по registry.npmjs.org 2026-12-10.",
+    "unbzip2-stream": { "version": "1.4.3", "license": "MIT", "purpose": "потоковая распаковка bzip2 (дамп Викисловаря)" },
+    "buffer": { "version": "6.0.3", "license": "MIT", "purpose": "зависимость unbzip2-stream" },
+    "through": { "version": "2.3.8", "license": "MIT", "purpose": "зависимость unbzip2-stream" }
+  },
+  "blocked": {
+    "opencorpora": "Заблокирована D16 (сайт недоступен на 2026-12-10 по проверке 06-licenses; лицензия CC BY-SA 3.0 только по архиву 2024). Не использовать; не смешивать CC BY-SA 3.0 и 4.0.",
+    "frequencyCorpora": "НКРЯ, OpenSubtitles/FrequencyWords и подобные — права неясны (docs/licenses.md §4), не использовать.",
+    "aotThesaurus": "LGPL 2.1 — исключён (docs/licenses.md §3.3/§4)."
+  }
+}

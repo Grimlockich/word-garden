@@ -1,0 +1,7 @@
+{
+  "sha": "79195b017e6d70151337856c59e7d13d311d6630",
+  "commitDate": "2026-11-24T12:38:09Z",
+  "message": "Update Aragonese spelling dictionary to 1.1.0\n\nRefresh the bundled dictionary with upstream 1.1.0: 52,001 entries,\nexpanded reviewed vocabulary and nominal/verbal morphology, and\nconsolidated affix-based inflection and apostrophization.\nPreserve the extension identifier, locale mapping and licensing.\n\nUpstream reports 95.43% token recognition on Common Voice v25 and\n36,344 scoped checks with Hunspell 1.7.2. These upstream results\nwere not rerun as part of this packaging update.\n\nUpstream: https://github.com/Juanpabl/hunspell-an/releases/tag/v1.1.0\n\nValidation: XML parsing, entry count, source comparison, native\nHunspell smoke test and git diff --check. No full LibreOffice build.\n\nChange-Id: Ic786ab9c3b7aa31760d846d198b2d0e93eb98193\nReviewed-on: https://gerrit.libreoffice.org/c/dictionaries/+/214637\nTested-by: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\nReviewed-by: Adolfo Jayme Barrientos <fitojb@ubuntu.com>",
+  "htmlUrl": "https://github.com/LibreOffice/dictionaries/commit/79195b017e6d70151337856c59e7d13d311d6630",
+  "checkedAt": "2026-12-10T18:43:18.450Z"
+}

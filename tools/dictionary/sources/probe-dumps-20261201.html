@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+        <title>ruwiktionary dump progress on 20261201</title>
+        <link rel="stylesheet" type="text/css" href="/dumps.css" />
+        <style type="text/css">
+		.siteinfo {
+			text-align: center;
+		}
+		li {
+			list-style-type: none;
+			padding: 0.5em 1.5em 0.5em 1.5em;
+			background: #fff;
+			margin-bottom: 1em;
+		}
+		li li {
+			background-color: white;
+			box-shadow: none;
+			border-top: none;
+			padding: 0px;
+			margin-bottom: 0em;
+		}
+		li ul {
+			margin-top: 4px;
+			margin-bottom: 8px;
+			box-shadow: none;
+			border-top: none;
+			padding: 0.5em 0px 0px;
+		}
+		.detail {
+			font-weight: normal;
+			font-style: italic;
+		}
+		.updates {
+			font: monospace;
+			font-size: smaller;
+		}
+		.status {
+			font-weight: bold;
+		}
+		.status, .checksum {
+			padding-left: 1em;
+			padding-right: 1em;
+		}
+		li.in-progress {
+			border-top: 3px solid #3366cc;
+			border-right: 1px solid #a2a9b1;
+			border-left: 1px solid #a2a9b1;
+			border-bottom: 1px solid #a2a9b1;
+			border-radius: 2px;
+			padding: 12px;
+			font-weight: bold;
+		}
+		li.done {
+			border-top: 3px solid #00af89;
+			border-right: 1px solid #a2a9b1;
+			border-left: 1px solid #a2a9b1;
+			border-bottom: 1px solid #a2a9b1;
+			border-radius: 2px;
+			padding: 12px;
+		}
+		li.failed {
+			color: #b32424;
+			font-weight: bold;
+			border-right: 1px solid #a2a9b1;
+			border-left: 1px solid #a2a9b1;
+			border-bottom: 1px solid #a2a9b1;
+			border-radius: 2px;
+			padding: 12px;
+		}
+		.waiting {
+			color: #c8ccd1;
+			box-shadow: none;
+			border-top: none;
+		}
+		.progress {
+			font-family: monospace;
+			font-size: 80%;
+			margin-left: .5in;
+		}
+		.notice {
+			border: none;
+			background-color: transparent;
+			font-weight: normal;
+			color: #b32424;
+		}
+        </style>
+</head>
+
+<body>
+        <h1>ruwiktionary dump progress on 20261201</h1>
+
+        <p class="siteinfo">
+                This is the Wikimedia dump service.
+                Please read the <a href='../../legal.html'>copyrights</a> information.
+                See <a href="http://meta.wikimedia.org/wiki/Data_dumps">Meta:Data dumps</a>
+                for documentation on the provided data formats.
+        </p>
+        <p>
+          Older versions of the 7zip decoder on Windows are known to have
+          <a href="https://phabricator.wikimedia.org/T208647">problems</a> with some bz2-format
+          files for larger wikis; we recommend the use of bzip2 for Windows for these cases.
+          7zip 20.00 alpha (x64) on Win10 LTSC 2019 and later versions should work properly.
+        </p>
+        <p>
+          Please report problems with these dumps on Phabricator and add the
+          <a href="https://phabricator.wikimedia.org/project/profile/1519/">Dumps-generation</a> tag.
+        </p>
+        <p class="notice"></p>
+
+        <p>See <a href="../../backup-index.html">all databases list</a>.</p>
+
+        <p class="previous">
+                <a href="../20261101/">Last dumped on 2026-11-01</a>
+        </p>
+
+        <p>
+          For a machine-readable version of the information on this page,
+          see <a href="dumpstatus.json">the json status file.</a>
+        </p>
+
+        <p class="status">
+                <span class='done'>Dump complete</span>
+        </p>
+
+        <p class="checksum">
+                Verify downloaded files against the <a href="/ruwiktionary/20261201/ruwiktionary-20261201-md5sums.txt">(md5)</a>, <a href="/ruwiktionary/20261201/ruwiktionary-20261201-sha1sums.txt">(sha1)</a> checksums
+                to check for corrupted files.
+        </p>
+
+        <ul>
+                <li class='done'><span class='updates'>2026-12-02 00:16:01</span> <span class='status'>done</span> <span class='title'>Recombine multiple bz2 streams</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream.xml.bz2">ruwiktionary-20261201-pages-articles-multistream.xml.bz2</a> 387.7 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream-index.txt.bz2">ruwiktionary-20261201-pages-articles-multistream-index.txt.bz2</a> 17.5 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:15:14</span> <span class='status'>done</span> <span class='title'>Articles, templates, media/file descriptions, and primary meta-pages, in multiple bz2 streams, 100 pages per stream</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream1.xml-p1p1500000.bz2">ruwiktionary-20261201-pages-articles-multistream1.xml-p1p1500000.bz2</a> 262.0 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream-index1.txt-p1p1500000.bz2">ruwiktionary-20261201-pages-articles-multistream-index1.txt-p1p1500000.bz2</a> 8.8 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream1.xml-p1500001p3000000.bz2">ruwiktionary-20261201-pages-articles-multistream1.xml-p1500001p3000000.bz2</a> 100.0 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream-index1.txt-p1500001p3000000.bz2">ruwiktionary-20261201-pages-articles-multistream-index1.txt-p1500001p3000000.bz2</a> 7.6 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream1.xml-p3000001p3181299.bz2">ruwiktionary-20261201-pages-articles-multistream1.xml-p3000001p3181299.bz2</a> 25.7 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles-multistream-index1.txt-p3000001p3181299.bz2">ruwiktionary-20261201-pages-articles-multistream-index1.txt-p3000001p3181299.bz2</a> 1.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 04:08:18</span> <span class='status'>done</span> <span class='title'>Deprecated, sunset in January 2027: All pages with complete edit history (.7z)</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p1p63114.7z">ruwiktionary-20261201-pages-meta-history1.xml-p1p63114.7z</a> 147.1 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p63115p139853.7z">ruwiktionary-20261201-pages-meta-history1.xml-p63115p139853.7z</a> 130.5 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p139854p223289.7z">ruwiktionary-20261201-pages-meta-history1.xml-p139854p223289.7z</a> 157.8 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p223290p316648.7z">ruwiktionary-20261201-pages-meta-history1.xml-p223290p316648.7z</a> 133.1 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p316649p562006.7z">ruwiktionary-20261201-pages-meta-history1.xml-p316649p562006.7z</a> 130.0 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p562007p866202.7z">ruwiktionary-20261201-pages-meta-history1.xml-p562007p866202.7z</a> 162.9 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p866203p1148962.7z">ruwiktionary-20261201-pages-meta-history1.xml-p866203p1148962.7z</a> 173.7 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p1148963p1404614.7z">ruwiktionary-20261201-pages-meta-history1.xml-p1148963p1404614.7z</a> 197.2 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p1404615p2406485.7z">ruwiktionary-20261201-pages-meta-history1.xml-p1404615p2406485.7z</a> 95.1 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p2406486p3181301.7z">ruwiktionary-20261201-pages-meta-history1.xml-p2406486p3181301.7z</a> 199.4 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 03:24:31</span> <span class='status'>done</span> <span class='title'>Deprecated, sunset in January 2027: All pages with complete edit history (.bz2)</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p1p63114.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p1p63114.bz2</a> 301.8 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p63115p139853.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p63115p139853.bz2</a> 147.5 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p139854p223289.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p139854p223289.bz2</a> 432.7 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p223290p316648.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p223290p316648.bz2</a> 154.9 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p316649p562006.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p316649p562006.bz2</a> 239.3 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p562007p866202.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p562007p866202.bz2</a> 338.4 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p866203p1148962.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p866203p1148962.bz2</a> 347.0 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p1148963p1404614.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p1148963p1404614.bz2</a> 1.7 GB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p1404615p2406485.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p1404615p2406485.bz2</a> 159.8 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-history1.xml-p2406486p3181301.bz2">ruwiktionary-20261201-pages-meta-history1.xml-p2406486p3181301.bz2</a> 2.8 GB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 01:00:14</span> <span class='status'>done</span> <span class='title'>Recombine Log events to all pages and users</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging.xml.gz">ruwiktionary-20261201-pages-logging.xml.gz</a> 192.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 01:00:11</span> <span class='status'>done</span> <span class='title'>Log events to all pages and users.</span><ul><li class='detail'>This contains the log of actions performed on pages and users.</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging1.xml.gz">ruwiktionary-20261201-pages-logging1.xml.gz</a> 29.3 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging2.xml.gz">ruwiktionary-20261201-pages-logging2.xml.gz</a> 22.3 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging3.xml.gz">ruwiktionary-20261201-pages-logging3.xml.gz</a> 22.5 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging4.xml.gz">ruwiktionary-20261201-pages-logging4.xml.gz</a> 30.8 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging5.xml.gz">ruwiktionary-20261201-pages-logging5.xml.gz</a> 29.4 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-logging6.xml.gz">ruwiktionary-20261201-pages-logging6.xml.gz</a> 57.9 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:56:51</span> <span class='status'>done</span> <span class='title'>Deprecated, sunset in January 2027: Recombine all pages, current versions only.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-current.xml.bz2">ruwiktionary-20261201-pages-meta-current.xml.bz2</a> 368.8 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:53:11</span> <span class='status'>done</span> <span class='title'>Deprecated, sunset in January 2027: All pages, current versions only.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-current1.xml-p1p1500000.bz2">ruwiktionary-20261201-pages-meta-current1.xml-p1p1500000.bz2</a> 256.7 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-current1.xml-p1500001p3000000.bz2">ruwiktionary-20261201-pages-meta-current1.xml-p1500001p3000000.bz2</a> 89.0 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-meta-current1.xml-p3000001p3181301.bz2">ruwiktionary-20261201-pages-meta-current1.xml-p3000001p3181301.bz2</a> 23.7 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:01:03</span> <span class='status'>done</span> <span class='title'><big><b>Recombine articles, templates, media/file descriptions, and primary meta-pages.</b></big></span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles.xml.bz2">ruwiktionary-20261201-pages-articles.xml.bz2</a> 324.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:58:16</span> <span class='status'>done</span> <span class='title'><big><b>Articles, templates, media/file descriptions, and primary meta-pages.</b></big></span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles1.xml-p1p1500000.bz2">ruwiktionary-20261201-pages-articles1.xml-p1p1500000.bz2</a> 226.0 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles1.xml-p1500001p3000000.bz2">ruwiktionary-20261201-pages-articles1.xml-p1500001p3000000.bz2</a> 78.1 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles1.xml-p3000001p3181299.bz2">ruwiktionary-20261201-pages-articles1.xml-p3000001p3181299.bz2</a> 20.6 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:12:24</span> <span class='status'>done</span> <span class='title'>Deprecated, sunset in January 2027: Recombine first-pass for page XML data dumps</span><ul><li class='detail'>These files contain no page text, only revision metadata.</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-stub-meta-history.xml.gz">ruwiktionary-20261201-stub-meta-history.xml.gz</a> 1.1 GB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-stub-meta-current.xml.gz">ruwiktionary-20261201-stub-meta-current.xml.gz</a> 206.2 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-stub-articles.xml.gz">ruwiktionary-20261201-stub-articles.xml.gz</a> 193.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:00:53</span> <span class='status'>done</span> <span class='title'>Deprecated, sunset in January 2027: First-pass for page XML data dumps</span><ul><li class='detail'>These files contain no page text, only revision metadata.</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-stub-meta-history1.xml.gz">ruwiktionary-20261201-stub-meta-history1.xml.gz</a> 1.1 GB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-stub-meta-current1.xml.gz">ruwiktionary-20261201-stub-meta-current1.xml.gz</a> 206.2 MB</li>
+<li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-stub-articles1.xml.gz">ruwiktionary-20261201-stub-articles1.xml.gz</a> 193.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:57:51</span> <span class='status'>done</span> <span class='title'>Annotation (tag) names and ids.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-change_tag_def.sql.gz">ruwiktionary-20261201-change_tag_def.sql.gz</a> 1 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:57:49</span> <span class='status'>done</span> <span class='title'>List of annotations (tags) for revisions and log entries</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-change_tag.sql.gz">ruwiktionary-20261201-change_tag.sql.gz</a> 27.6 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:57:40</span> <span class='status'>done</span> <span class='title'>List of all page titles</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-all-titles.gz">ruwiktionary-20261201-all-titles.gz</a> 11.5 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:57:35</span> <span class='status'>done</span> <span class='title'>List of page titles in main namespace</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-all-titles-in-ns0.gz">ruwiktionary-20261201-all-titles-in-ns0.gz</a> 8.8 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:57:28</span> <span class='status'>done</span> <span class='title'>Namespaces, namespace aliases, magic words (formatversion=2).</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-siteinfo2-namespacesv2.json.gz">ruwiktionary-20261201-siteinfo2-namespacesv2.json.gz</a> 7 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-02 00:57:26</span> <span class='status'>done</span> <span class='title'>Namespaces, namespace aliases, magic words.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-siteinfo-namespaces.json.gz">ruwiktionary-20261201-siteinfo-namespaces.json.gz</a> 7 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:25</span> <span class='status'>done</span> <span class='title'>Language proficiency information per user.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-babel.sql.gz">ruwiktionary-20261201-babel.sql.gz</a> 3 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:23</span> <span class='status'>done</span> <span class='title'>Tracks which pages use which Wikidata items or properties and what aspect (e.g. item label) is used.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-wbc_entity_usage.sql.gz">ruwiktionary-20261201-wbc_entity_usage.sql.gz</a> 340 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:21</span> <span class='status'>done</span> <span class='title'>This contains the SiteMatrix information from meta.wikimedia.org provided as a table.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-sites.sql.gz">ruwiktionary-20261201-sites.sql.gz</a> 23 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:19</span> <span class='status'>done</span> <span class='title'>This contains per-namespace, per-user and overall statistics for reviews of revisions.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-flaggedrevs_statistics.sql.gz">ruwiktionary-20261201-flaggedrevs_statistics.sql.gz</a> 3.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:17</span> <span class='status'>done</span> <span class='title'>This contains information about users who were demoted from being able to review flagged revisions, so they do not get autopromoted by mistake.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-flaggedrevs_promote.sql.gz">ruwiktionary-20261201-flaggedrevs_promote.sql.gz</a> 19 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:15</span> <span class='status'>done</span> <span class='title'>This stores settings on how to select the stable/default revision.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-flaggedpage_config.sql.gz">ruwiktionary-20261201-flaggedpage_config.sql.gz</a> 791 bytes</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:20:13</span> <span class='status'>done</span> <span class='title'>This contains a row for each flagged revision containing who flagged it, when it was flagged, the flag values, and the quality tier those flags fall under.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-flaggedrevs.sql.gz">ruwiktionary-20261201-flaggedrevs.sql.gz</a> 82.6 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:53</span> <span class='status'>done</span> <span class='title'>This contains a row for each flagged article containing the stable revision ID, if the lastest edit was flagged, and how long edits have been pending.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-flaggedpages.sql.gz">ruwiktionary-20261201-flaggedpages.sql.gz</a> 13.2 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:49</span> <span class='status'>done</span> <span class='title'>Annotation (tag) names and ids.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-change_tag_def.sql.gz">ruwiktionary-20261201-change_tag_def.sql.gz</a> 1 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:46</span> <span class='status'>done</span> <span class='title'>List of annotations (tags) for revisions and log entries</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-change_tag.sql.gz">ruwiktionary-20261201-change_tag.sql.gz</a> 27.6 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:38</span> <span class='status'>done</span> <span class='title'>List of pages' geographical coordinates</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-geo_tags.sql.gz">ruwiktionary-20261201-geo_tags.sql.gz</a> 878 bytes</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:36</span> <span class='status'>done</span> <span class='title'>Interwiki link tracking records</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-iwlinks.sql.gz">ruwiktionary-20261201-iwlinks.sql.gz</a> 11.0 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:30</span> <span class='status'>done</span> <span class='title'>Redirect list</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-redirect.sql.gz">ruwiktionary-20261201-redirect.sql.gz</a> 3.8 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:27</span> <span class='status'>done</span> <span class='title'>Nonexistent pages that have been protected.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-protected_titles.sql.gz">ruwiktionary-20261201-protected_titles.sql.gz</a> 7 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:25</span> <span class='status'>done</span> <span class='title'>Name/value pairs for pages.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-page_props.sql.gz">ruwiktionary-20261201-page_props.sql.gz</a> 2.5 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:23</span> <span class='status'>done</span> <span class='title'>Newer per-page restrictions table.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-page_restrictions.sql.gz">ruwiktionary-20261201-page_restrictions.sql.gz</a> 275 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:21</span> <span class='status'>done</span> <span class='title'>Base per-page data (id, title, old restrictions, etc).</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-page.sql.gz">ruwiktionary-20261201-page.sql.gz</a> 76.7 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:04</span> <span class='status'>done</span> <span class='title'>Category information.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-category.sql.gz">ruwiktionary-20261201-category.sql.gz</a> 3.6 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:02</span> <span class='status'>done</span> <span class='title'>Past user group assignments.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-user_former_groups.sql.gz">ruwiktionary-20261201-user_former_groups.sql.gz</a> 1 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:19:00</span> <span class='status'>done</span> <span class='title'>User group assignments.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-user_groups.sql.gz">ruwiktionary-20261201-user_groups.sql.gz</a> 2 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:18:58</span> <span class='status'>done</span> <span class='title'>Wiki interlanguage link records.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-langlinks.sql.gz">ruwiktionary-20261201-langlinks.sql.gz</a> 49.4 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:18:44</span> <span class='status'>done</span> <span class='title'>Wiki external URL link records.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-externallinks.sql.gz">ruwiktionary-20261201-externallinks.sql.gz</a> 6.9 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:18:40</span> <span class='status'>done</span> <span class='title'>Link records used in other tables.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-linktarget.sql.gz">ruwiktionary-20261201-linktarget.sql.gz</a> 47.9 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:18:25</span> <span class='status'>done</span> <span class='title'>Wiki template inclusion link records.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-templatelinks.sql.gz">ruwiktionary-20261201-templatelinks.sql.gz</a> 196.9 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:17:11</span> <span class='status'>done</span> <span class='title'>Wiki media/files usage records.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-imagelinks.sql.gz">ruwiktionary-20261201-imagelinks.sql.gz</a> 8.8 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:17:06</span> <span class='status'>done</span> <span class='title'>Wiki category membership link records.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-categorylinks.sql.gz">ruwiktionary-20261201-categorylinks.sql.gz</a> 156.8 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:15:48</span> <span class='status'>done</span> <span class='title'>Wiki page-to-page link records.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-pagelinks.sql.gz">ruwiktionary-20261201-pagelinks.sql.gz</a> 118.4 MB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:14:59</span> <span class='status'>done</span> <span class='title'>Metadata on current versions of uploaded media/files.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-image.sql.gz">ruwiktionary-20261201-image.sql.gz</a> 19 KB</li></ul></li>
+<li class='done'><span class='updates'>2026-12-01 23:14:57</span> <span class='status'>done</span> <span class='title'>A few statistics such as the page count.</span><ul><li class='file'><a href="/ruwiktionary/20261201/ruwiktionary-20261201-site_stats.sql.gz">ruwiktionary-20261201-site_stats.sql.gz</a> 860 bytes</li></ul></li>
+        </ul>
+
+</body>
+</html>

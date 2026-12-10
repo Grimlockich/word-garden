@@ -1,0 +1,152 @@
+[
+  {
+    "name": "cat-subcats",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&list=categorymembers&cmtitle=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5+%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5&cmtype=subcat&cmlimit=50",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:46.973Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 4990,
+    "savedBody": "probe-cat-subcats.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "cat-members-sample",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&list=categorymembers&cmtitle=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5+%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5&cmtype=page&cmlimit=30",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:47.643Z",
+    "status": 200,
+    "contentLength": "2131",
+    "lastModified": null,
+    "bodyBytes": 2131,
+    "savedBody": "probe-cat-members.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "page-cats-dom",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&titles=%D0%B4%D0%BE%D0%BC&prop=categories&cllimit=50",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:47.973Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 9849,
+    "savedBody": "probe-cats-dom.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "page-cats-moskva",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&titles=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&prop=categories&cllimit=50",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:48.190Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 9075,
+    "savedBody": "probe-cats-moskva.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "page-cats-sssr",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&titles=%D0%A1%D0%A1%D0%A1%D0%A0&prop=categories&cllimit=50",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:48.413Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 2847,
+    "savedBody": "probe-cats-sssr.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "page-cats-nozhnitsy",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&titles=%D0%BD%D0%BE%D0%B6%D0%BD%D0%B8%D1%86%D1%8B&prop=categories&cllimit=50",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:48.643Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 4907,
+    "savedBody": "probe-cats-nozhnitsy.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "wikitext-moskva",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:48.840Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 115323,
+    "savedBody": "probe-wikitext-moskva.json",
+    "bodyClipped": true
+  },
+  {
+    "name": "wikitext-sssr",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D0%A1%D0%A1%D0%A1%D0%A0&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:49.662Z",
+    "status": 200,
+    "contentLength": null,
+    "lastModified": null,
+    "bodyBytes": 13671,
+    "savedBody": "probe-wikitext-sssr.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "wikitext-yolka",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D1%91%D0%BB%D0%BA%D0%B0&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:49.877Z",
+    "status": 429,
+    "contentLength": "274",
+    "lastModified": null,
+    "bodyBytes": 274,
+    "savedBody": "probe-wikitext-yolka.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "dumpstatus-20261201",
+    "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/dumpstatus.json",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:50.038Z",
+    "status": 200,
+    "contentLength": "24848",
+    "lastModified": "Wed, 02 Dec 2026 04:08:26 GMT",
+    "bodyBytes": 24848,
+    "savedBody": "probe-dumpstatus-20261201.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "pages-articles-20261201-HEAD",
+    "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/ruwiktionary-20261201-pages-articles.xml.bz2",
+    "method": "HEAD",
+    "checkedAt": "2026-12-10T18:33:50.601Z",
+    "status": 200,
+    "contentLength": "339909965",
+    "lastModified": "Wed, 02 Dec 2026 00:01:02 GMT"
+  },
+  {
+    "name": "all-titles-20261201-HEAD",
+    "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/ruwiktionary-20261201-all-titles-in-ns0.gz",
+    "method": "HEAD",
+    "checkedAt": "2026-12-10T18:33:52.006Z",
+    "status": 200,
+    "contentLength": "9275336",
+    "lastModified": "Wed, 02 Dec 2026 00:57:34 GMT"
+  },
+  {
+    "name": "dumps-20261201-index",
+    "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:33:52.134Z",
+    "status": 200,
+    "contentLength": "27744",
+    "lastModified": "Wed, 02 Dec 2026 04:08:26 GMT",
+    "bodyBytes": 27744,
+    "savedBody": "probe-dumps-20261201.html",
+    "bodyClipped": false
+  }
+]

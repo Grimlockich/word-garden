@@ -1,0 +1,62 @@
+[
+  {
+    "name": "ru_RU.dic",
+    "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/ru_RU/ru_RU.dic",
+    "checkedAt": "2026-12-10T18:36:32.758Z",
+    "status": 200,
+    "bytes": 3473191,
+    "sha256": "f6047416a0204adbecf3a451b874ec8a97ee37e2cbc714466ef04d8dbcc0d6fc",
+    "savedTo": "C:\\Users\\79033\\AppData\\Local\\Temp\\opencode\\wg-dict-probe\\ru_RU.dic"
+  },
+  {
+    "name": "ru_RU.aff",
+    "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/ru_RU/ru_RU.aff",
+    "checkedAt": "2026-12-10T18:36:33.956Z",
+    "status": 200,
+    "bytes": 71236,
+    "sha256": "38ce7d4af78e211e9bafe4bf7e3d6a2c420591136cb738ec6648f8fdf6524cd7",
+    "savedTo": "C:\\Users\\79033\\Desktop\\sites\\word-garden\\tools\\dictionary\\sources\\ru_RU.aff"
+  },
+  {
+    "name": "README_ru_RU.txt",
+    "url": "https://raw.githubusercontent.com/LibreOffice/dictionaries/79195b017e6d70151337856c59e7d13d311d6630/ru_RU/README_ru_RU.txt",
+    "checkedAt": "2026-12-10T18:36:34.261Z",
+    "status": 200,
+    "bytes": 1886,
+    "sha256": "262af2f6ad70a61e5ee1332ff44fa8ee50edca819cf33207d8ad6ba6a0c9be52",
+    "savedTo": "C:\\Users\\79033\\Desktop\\sites\\word-garden\\tools\\dictionary\\sources\\README_ru_RU.txt"
+  },
+  {
+    "name": "wikitext-дома",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D0%B4%D0%BE%D0%BC%D0%B0&prop=wikitext",
+    "checkedAt": "2026-12-10T18:36:34.712Z",
+    "status": 200,
+    "bodyBytes": 9003,
+    "morphTemplates": [
+      "adv ru",
+      "сущ ru\n",
+      "сущ orv ",
+      "adv cu",
+      "сущ inh "
+    ],
+    "categories": []
+  },
+  {
+    "name": "wikitext-столом",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%BC&prop=wikitext",
+    "checkedAt": "2026-12-10T18:36:36.665Z",
+    "status": 200,
+    "bodyBytes": 44,
+    "morphTemplates": [],
+    "categories": []
+  },
+  {
+    "name": "all-titles-in-ns0.gz",
+    "url": "https://dumps.wikimedia.org/ruwiktionary/20261201/ruwiktionary-20261201-all-titles-in-ns0.gz",
+    "checkedAt": "2026-12-10T18:36:38.372Z",
+    "status": 200,
+    "bytes": 9275336,
+    "sha256": "ee873be8cbb89d54c1761925a41c9019233fed685f5d15f9e35df75a26071db7",
+    "savedTo": "C:\\Users\\79033\\AppData\\Local\\Temp\\opencode\\wg-dict-probe\\all-titles.gz"
+  }
+]

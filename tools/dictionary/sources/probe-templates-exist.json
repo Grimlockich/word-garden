@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Шаблон:устар.",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:вульг.",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:обсц.",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:бран.",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:Форма-сущ",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:топоним",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:сущ ru",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:табу",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:сущ-ru",
+    "exists": true
+  },
+  {
+    "title": "Шаблон:антропоним",
+    "exists": false
+  },
+  {
+    "title": "Шаблон:имя",
+    "exists": false
+  },
+  {
+    "title": "Шаблон:фамилия",
+    "exists": false
+  },
+  {
+    "title": "Шаблон:аббр ru",
+    "exists": false
+  }
+]

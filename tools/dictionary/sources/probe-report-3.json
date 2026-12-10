@@ -1,0 +1,79 @@
+[
+  {
+    "name": "membership",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&titles=%D0%B4%D0%BE%D0%BC%7C%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%7C%D0%90%D0%B0%D1%85%D0%B5%D0%BD%7C%D0%A1%D0%A1%D0%A1%D0%A0%7C%D0%BD%D0%BE%D0%B6%D0%BD%D0%B8%D1%86%D1%8B%7C%D0%B4%D0%BE%D0%BC%D0%B0%7C%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%7C%D1%91%D0%BB%D0%BA%D0%B0%7C%D1%81%D1%82%D0%BE%D0%BB%7C%D0%90%D0%B0%D1%80%D0%BE%D0%BD&prop=categories&clcategories=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5+%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5&cllimit=50",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:46.089Z",
+    "status": 200,
+    "contentLength": "2570",
+    "bodyBytes": 2570,
+    "savedBody": "probe-membership.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "catinfo-forms",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&titles=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A4%D0%BE%D1%80%D0%BC%D1%8B+%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%2Fru%7C%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3APluralia+tantum%2Fru%7C%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%90%D0%B1%D0%B1%D1%80%D0%B5%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D1%8B%2Fru%7C%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%A1%D1%83%D0%B1%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%B2%D0%B0%D1%82%D1%8B%2Fru&prop=categoryinfo",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:48.117Z",
+    "status": 200,
+    "contentLength": "999",
+    "bodyBytes": 999,
+    "savedBody": "probe-catinfo-forms.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "allcats-sobstvennye",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=query&list=allcategories&acprefix=%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B5+%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5&aclimit=20",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:49.837Z",
+    "status": 200,
+    "contentLength": "49",
+    "bodyBytes": 49,
+    "savedBody": "probe-allcats-sobstvennye.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "template-sush-ru-doc",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%3A%D1%81%D1%83%D1%89-ru%2F%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:51.511Z",
+    "status": 200,
+    "contentLength": null,
+    "bodyBytes": 44874,
+    "savedBody": "probe-template-sush-ru-doc.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "wikitext-doma",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D0%B4%D0%BE%D0%BC%D0%B0&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:53.921Z",
+    "status": 200,
+    "contentLength": null,
+    "bodyBytes": 21799,
+    "savedBody": "probe-wikitext-doma.json",
+    "bodyClipped": true
+  },
+  {
+    "name": "wikitext-aachen",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D0%90%D0%B0%D1%85%D0%B5%D0%BD&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:55.747Z",
+    "status": 200,
+    "contentLength": null,
+    "bodyBytes": 7858,
+    "savedBody": "probe-wikitext-aachen.json",
+    "bodyClipped": false
+  },
+  {
+    "name": "wikitext-yolka-retry",
+    "url": "https://ru.wiktionary.org/w/api.php?format=json&action=parse&page=%D1%91%D0%BB%D0%BA%D0%B0&prop=wikitext",
+    "method": "GET",
+    "checkedAt": "2026-12-10T18:34:57.470Z",
+    "status": 200,
+    "contentLength": "21777",
+    "bodyBytes": 21777,
+    "savedBody": "probe-wikitext-yolka.json",
+    "bodyClipped": false
+  }
+]
