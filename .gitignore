@@ -1,14 +1,27 @@
-node_modules/
-dist/
-coverage/
-android/.gradle/
-android/local.properties
-android/**/build/
-*.jks
-*.keystore
+# Gradle / Android
+.gradle/
+build/
+local.properties
 *.apk
 *.aab
-.env
-.env.*
-# Agent profiles are local coordination tooling, not part of the application.
+*.keystore
+*.jks
+.cxx/
+captures/
+output.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Node (инструменты пайплайна словаря)
+node_modules/
+
+# Локальные профили агентов — не публикуются
 .opencode/
+
+# OS / logs
+Thumbs.db
+.DS_Store
+*.log
