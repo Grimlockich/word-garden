@@ -64,6 +64,25 @@ Gradle current на 2026-12-10: 9.9.4 (services.gradle.org/versions/current, п�
 не в чат, не в git, не в логи. Репозиторий `Grimlockich/word-garden` на момент проверки PUBLIC
 (в старом README значился приватным) — пользователь предупреждён.
 
+## D18. Контракты утверждены координатором (2026-12-10, по docs/contracts.md)
+
+- Контракты `docs/contracts.md` + `core/api/**` (10 файлов) приняты как единственный источник
+  истины для типов/портов. Все 9 решений 05 (§13) утверждены: suspend-генератор; createNewGame;
+  onboardingCompleted в Settings; wordId=нормализованное слово; формула instanceId; канонический
+  contentHash; AdvanceDecision vs AdvanceResult; Overflow-исходы checked-арифметики;
+  AnswerInvalid.LevelCompleted; косметический tileOrder.
+- **Расширение мандата 08 (координатор):** помимо моделей §3 и `instanceIdOf`, 08 реализует в
+  `org.wordgarden.core.model`: (а) `Normalization.kt` — `fun normalize(raw: String, config:
+  NormalizationConfig): String` (NFC через java.text.Normalizer, lower, ё→е по флагам) и
+  `fun isAllowed(normalized: String, config: NormalizationConfig): Boolean` (только allowedLetters);
+  (б) `ContentHash.kt` — `canonicalContent(grid, targetWords, tiles)` и `contentHashOf(...)`
+  (SHA-256 hex lowercase, рецепт contracts §1.5, канонический порядок). В init моделей — только
+  дешёвые структурные проверки; семантика (связность/решаемость/словарь) — валидатор 16.
+- **Стратегия коммитов:** push 1 — только каркас 07 (пустой :core) для ранней проверки toolchain
+  в CI; push 2 — api (05) + модели (08) вместе. Коммиты/push выполняет только координатор.
+- Изменения контрактов — только через координатора с обновлением contracts.md и этого журнала.
+- Тестировщики 36/37/38 ревьюят контракты до реализации правил (отчёты docs/reports/).
+
 ## D17. Архитектура и версии утверждены координатором (2026-12-10, по docs/architecture.md)
 
 - **Модули:** `:core` (чистый Kotlin/JVM), `:data` (Room + DataStore), `:app` (Compose).
