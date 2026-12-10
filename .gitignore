@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+android/.gradle/
+android/local.properties
+android/**/build/
+*.jks
+*.keystore
+*.apk
+*.aab
+.env
+.env.*
+# Agent profiles are local coordination tooling, not part of the application.
+.opencode/
