@@ -38,6 +38,8 @@ XSS-синков, игрового network-кода, рекламы, треки�
 
 ## Пока не проверено / ограничения
 
+- Первый CI run `48608084744` завершился на setup-android: удалённый SDK-пакет `tools` отсутствует. Workflow исправлен явным `packages: platform-tools`; требуется повторная сборка. APK в первом запуске не создан.
+
 - Локально APK не собирался: Android SDK/JDK toolchain здесь не подготовлен. Фактический результат GitHub Actions фиксируется отдельно после push.
 - Реальная установка APK, cold offline first launch, Android «Назад», force-stop/resume, touch на устройстве, TalkBack, увеличенный шрифт и Android сетевой аудит не выполнены. Чек-лист: `docs/android-acceptance.md`.
 - Словарь AI-assisted и не прошёл полноценную человеческую лексикографическую проверку; provenance задокументирован. Повторы возможны.
